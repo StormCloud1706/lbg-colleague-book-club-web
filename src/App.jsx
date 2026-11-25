@@ -26,7 +26,7 @@ export default function App() {
             <Route path="/" element={<BookClubHome books={library.books} />} />
             <Route path="/reading-list" element={<ReadingList library={library} />} />
             <Route path="/past-reads" element={<PastReads library={library} />} />
-            <Route path="/book-picker" element={<BookPicker books={library.books} />} />
+            <Route path="/book-picker" element={<BookPicker books={library.books} onCoverResolved={library.setBookCover} />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </div>

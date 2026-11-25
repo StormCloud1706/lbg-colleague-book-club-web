@@ -1,13 +1,14 @@
 import { useMemo, useState } from 'react'
 import { Pencil, Plus, Search, Trash2 } from 'lucide-react'
 import BookForm from './BookForm.jsx'
+import BookCover from './BookCover.jsx'
 import Rating from './Rating.jsx'
 import './BookList.css'
 
 const PAGE_SIZE = 12
 
 export default function BookList({ library, status }) {
-  const { books, addBook, updateBook, deleteBook } = library
+  const { books, addBook, updateBook, deleteBook, setBookCover } = library
   const [query, setQuery] = useState('')
   const [genre, setGenre] = useState('')
   const [sort, setSort] = useState('recent')
@@ -54,14 +55,19 @@ export default function BookList({ library, status }) {
             <button className="icon-button" onClick={() => setEditing(book)} aria-label={`Edit ${book.title}`}><Pencil size={18} /></button>
             <button className="icon-button" onClick={() => remove(book)} aria-label={`Delete ${book.title}`}><Trash2 size={18} /></button>
           </div>
-          <h2>{book.title}</h2>
-          <p className="book-row__author">{book.author}</p>
-          <p className="book-row__genre">{[book.genre, book.secondaryGenre].filter(Boolean).join(' / ')}</p>
-          {past && <Rating value={book.rating} />}
-          <details><summary>Book details</summary>
-            {book.notes && <p>{book.notes}</p>}
-            {book.contentWarnings && <p><strong>Content warnings:</strong> <span className="preserve-lines">{book.contentWarnings}</span></p>}
-          </details>
+          <div className="book-row__content">
+            <BookCover book={book} onCoverResolved={setBookCover} />
+            <div className="book-row__information">
+              <h2>{book.title}</h2>
+              <p className="book-row__author">{book.author}</p>
+              <p className="book-row__genre">{[book.genre, book.secondaryGenre].filter(Boolean).join(' / ')}</p>
+              {past && <Rating value={book.rating} />}
+            </div>
+            <div className="book-row__details">
+              {book.notes && <p>{book.notes}</p>}
+              {book.contentWarnings && <p><strong>Content warnings:</strong> <span className="preserve-lines">{book.contentWarnings}</span></p>}
+            </div>
+          </div>
         </article>
       ))}
       {!filtered.length && <p className="empty-list">No books found.</p>}
