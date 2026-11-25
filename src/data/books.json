@@ -1,6 +1,7 @@
 [
   {
     "id": "girl-a",
+    "coverId": 10529866,
     "title": "Girl A",
     "author": "Abigail Dean",
     "genre": "Thriller",
@@ -13,6 +14,7 @@
   },
   {
     "id": "one-last-secret",
+    "coverId": 13109498,
     "title": "One Last Secret",
     "author": "Adele Parks",
     "genre": "Thriller",
@@ -25,6 +27,7 @@
   },
   {
     "id": "the-price",
+    "coverId": null,
     "title": "The Price You Pay",
     "author": "Aidan Truhen",
     "genre": "Thriller",
@@ -37,6 +40,7 @@
   },
   {
     "id": "the-christmas-murder-game",
+    "coverId": 13028633,
     "title": "The Christmas Murder Game",
     "author": "Alexandra Benedict",
     "genre": "Mystery",
@@ -49,6 +53,7 @@
   },
   {
     "id": "the-wedding-people",
+    "coverId": 15127690,
     "title": "The Wedding People",
     "author": "Alison Espach",
     "genre": "Contemporary Fiction",
@@ -61,6 +66,7 @@
   },
   {
     "id": "no-one-saw-a-thing",
+    "coverId": 14806843,
     "title": "No One Saw a Thing",
     "author": "Andrea Mara",
     "genre": "Thriller",
@@ -73,6 +79,7 @@
   },
   {
     "id": "project-hail-mary",
+    "coverId": 11200092,
     "title": "Project Hail Mary",
     "author": "Andy Weir",
     "genre": "Science Fiction",
@@ -85,6 +92,7 @@
   },
   {
     "id": "the-push",
+    "coverId": 10540935,
     "title": "The Push",
     "author": "Ashley Audrain",
     "genre": "Thriller",
@@ -97,6 +105,7 @@
   },
   {
     "id": "in-my-dreams-i-hold-a-knife",
+    "coverId": 11548627,
     "title": "In My Dreams I Hold a Knife",
     "author": "Ashley Winstead",
     "genre": "Thriller",
@@ -109,6 +118,7 @@
   },
   {
     "id": "demon-copperhead",
+    "coverId": 13141227,
     "title": "Demon Copperhead",
     "author": "Barbara Kingsolver",
     "genre": "Literary Fiction",
@@ -121,6 +131,7 @@
   },
   {
     "id": "the-long-way-to-a-small-angry-planet",
+    "coverId": 8902659,
     "title": "The Long Way to a Small, Angry Planet",
     "author": "Becky Chambers",
     "genre": "Science Fiction",
@@ -133,6 +144,7 @@
   },
   {
     "id": "the-long-shoe",
+    "coverId": null,
     "title": "The Long Shoe",
     "author": "Bob Mortimer",
     "genre": "Mystery",
@@ -145,6 +157,7 @@
   },
   {
     "id": "lessons-in-chemistry",
+    "coverId": 12725772,
     "title": "Lessons in Chemistry",
     "author": "Bonnie Garmus",
     "genre": "Historical Fiction",
@@ -157,6 +170,7 @@
   },
   {
     "id": "strangers-in-the-car",
+    "coverId": null,
     "title": "Strangers in the Car",
     "author": "C. M. Ewan",
     "genre": "Thriller",
@@ -169,6 +183,7 @@
   },
   {
     "id": "yesteryear",
+    "coverId": 15234864,
     "title": "Yesteryear",
     "author": "Caro Claire Burke",
     "genre": "Thriller",
@@ -181,6 +196,7 @@
   },
   {
     "id": "the-nowhere-child",
+    "coverId": 9171538,
     "title": "The Nowhere Child",
     "author": "Christian White",
     "genre": "Thriller",
@@ -193,6 +209,7 @@
   },
   {
     "id": "the-new-neighbours",
+    "coverId": null,
     "title": "The New Neighbours",
     "author": "Claire Douglas",
     "genre": "Thriller",
@@ -205,6 +222,7 @@
   },
   {
     "id": "the-woman-who-lied",
+    "coverId": null,
     "title": "The Woman Who Lied",
     "author": "Claire Douglas",
     "genre": "Thriller",
@@ -217,6 +235,7 @@
   },
   {
     "id": "slow-gods",
+    "coverId": 15215660,
     "title": "Slow Gods",
     "author": "Claire North",
     "genre": "Science Fiction",
@@ -229,6 +248,7 @@
   },
   {
     "id": "verity",
+    "coverId": 8747160,
     "title": "Verity",
     "author": "Colleen Hoover",
     "genre": "Thriller",
@@ -241,6 +261,7 @@
   },
   {
     "id": "the-road",
+    "coverId": 198120,
     "title": "The Road",
     "author": "Cormac McCarthy",
     "genre": "Science Fiction",
@@ -253,6 +274,7 @@
   },
   {
     "id": "the-tartar-steppe",
+    "coverId": 8137160,
     "title": "The Tartar Steppe",
     "author": "Dino Buzzati",
     "genre": "Literary Fiction",
@@ -265,6 +287,7 @@
   },
   {
     "id": "i-capture-the-castle",
+    "coverId": 5080686,
     "title": "I Capture the Castle",
     "author": "Dodie Smith",
     "genre": "Literary Fiction",
@@ -277,6 +300,7 @@
   },
   {
     "id": "the-glass-hotel",
+    "coverId": 9314949,
     "title": "The Glass Hotel",
     "author": "Emily St John Mandel",
     "genre": "Contemporary Fiction",
@@ -289,6 +313,7 @@
   },
   {
     "id": "fried-green-tomatoes-at-the-whistle-stop-cafe",
+    "coverId": 7292791,
     "title": "Fried Green Tomatoes at the Whistle Stop Cafe",
     "author": "Fannie Flagg",
     "genre": "Contemporary Fiction",
@@ -301,6 +326,7 @@
   },
   {
     "id": "the-inmate",
+    "coverId": 15125020,
     "title": "The Inmate",
     "author": "Freida McFadden",
     "genre": "Thriller",
@@ -313,6 +339,7 @@
   },
   {
     "id": "never-lie",
+    "coverId": 13198561,
     "title": "Never Lie",
     "author": "Freida McFadden",
     "genre": "Thriller",
@@ -325,6 +352,7 @@
   },
   {
     "id": "the-locked-door",
+    "coverId": 13156268,
     "title": "The Locked Door",
     "author": "Freida McFadden",
     "genre": "Thriller",
@@ -337,6 +365,7 @@
   },
   {
     "id": "white-nights",
+    "coverId": 14598226,
     "title": "White Nights",
     "author": "Fyodor Dostoevsky",
     "genre": "Literary Fiction",
@@ -349,6 +378,7 @@
   },
   {
     "id": "one-hundred-years-of-solitude",
+    "coverId": 15185412,
     "title": "One Hundred Years of Solitude",
     "author": "Gabriel García Márquez",
     "genre": "Literary Fiction",
@@ -361,6 +391,7 @@
   },
   {
     "id": "tomorrow-and-tomorrow-and-tomorrow",
+    "coverId": 12859975,
     "title": "Tomorrow, and Tomorrow, and Tomorrow",
     "author": "Gabrielle Zevin",
     "genre": "Literary Fiction",
@@ -373,6 +404,7 @@
   },
   {
     "id": "homage-to-catalonia",
+    "coverId": 7282177,
     "title": "Homage to Catalonia",
     "author": "George Orwell",
     "genre": "Non-Fiction",
@@ -385,6 +417,7 @@
   },
   {
     "id": "i-will-find-you",
+    "coverId": 13126395,
     "title": "I Will Find You",
     "author": "Harlan Coben",
     "genre": "Thriller",
@@ -397,6 +430,7 @@
   },
   {
     "id": "the-courage-to-be-disliked",
+    "coverId": 15129220,
     "title": "The Courage to Be Disliked",
     "author": "Ichiro Kishimi and Fumitake Koga",
     "genre": "Non-Fiction",
@@ -409,6 +443,7 @@
   },
   {
     "id": "i-robot",
+    "coverId": 12385229,
     "title": "I, Robot",
     "author": "Isaac Asimov",
     "genre": "Science Fiction",
@@ -421,6 +456,7 @@
   },
   {
     "id": "do-no-harm",
+    "coverId": null,
     "title": "Do No Harm",
     "author": "Jack Jordan",
     "genre": "Thriller",
@@ -433,6 +469,7 @@
   },
   {
     "id": "i-who-have-never-known-men",
+    "coverId": 14840892,
     "title": "I Who Have Never Known Men",
     "author": "Jacqueline Harpman",
     "genre": "Science Fiction",
@@ -445,6 +482,7 @@
   },
   {
     "id": "the-last-of-the-mohicans",
+    "coverId": 8236937,
     "title": "The Last of the Mohicans",
     "author": "James Fenimore Cooper",
     "genre": "Historical Fiction",
@@ -457,6 +495,7 @@
   },
   {
     "id": "the-eyre-affair",
+    "coverId": 2401550,
     "title": "The Eyre Affair",
     "author": "Jasper Fforde",
     "genre": "Fantasy",
@@ -469,6 +508,7 @@
   },
   {
     "id": "the-glass-castle",
+    "coverId": 11517692,
     "title": "The Glass Castle",
     "author": "Jeannette Walls",
     "genre": "Non-Fiction",
@@ -481,6 +521,7 @@
   },
   {
     "id": "the-foster-child",
+    "coverId": 14713616,
     "title": "The Foster Child",
     "author": "Jenny Blackhurst",
     "genre": "Thriller",
@@ -493,6 +534,7 @@
   },
   {
     "id": "all-my-mothers",
+    "coverId": 12382292,
     "title": "All My Mothers",
     "author": "Joanna Glen",
     "genre": "Literary Fiction",
@@ -505,6 +547,7 @@
   },
   {
     "id": "the-one",
+    "coverId": 9171896,
     "title": "The One",
     "author": "John Marrs",
     "genre": "Thriller",
@@ -517,6 +560,7 @@
   },
   {
     "id": "what-lies-between-us",
+    "coverId": 12417600,
     "title": "What Lies Between Us",
     "author": "John Marrs",
     "genre": "Thriller",
@@ -529,6 +573,7 @@
   },
   {
     "id": "bridgerton-series",
+    "coverId": null,
     "title": "Bridgerton Series",
     "author": "Julia Quinn",
     "genre": "Romance",
@@ -541,6 +586,7 @@
   },
   {
     "id": "the-ministry-of-time",
+    "coverId": 14621125,
     "title": "The Ministry of Time",
     "author": "Kaliane Bradley",
     "genre": "Science Fiction",
@@ -553,6 +599,7 @@
   },
   {
     "id": "out-of-africa",
+    "coverId": 14895186,
     "title": "Out of Africa",
     "author": "Karen Blixen",
     "genre": "Non-Fiction",
@@ -565,6 +612,7 @@
   },
   {
     "id": "booth",
+    "coverId": 12434605,
     "title": "Booth",
     "author": "Karen Joy Fowler",
     "genre": "Historical Fiction",
@@ -577,6 +625,7 @@
   },
   {
     "id": "the-remains-of-the-day",
+    "coverId": 95742,
     "title": "The Remains of the Day",
     "author": "Kazuo Ishiguro",
     "genre": "Literary Fiction",
@@ -589,6 +638,7 @@
   },
   {
     "id": "station-eleven",
+    "coverId": 7369961,
     "title": "Station Eleven",
     "author": "Emily St John Mandel",
     "genre": "Science Fiction",
@@ -601,6 +651,7 @@
   },
   {
     "id": "pretty-girls",
+    "coverId": 7436192,
     "title": "Pretty Girls",
     "author": "Karin Slaughter",
     "genre": "Thriller",
@@ -613,6 +664,7 @@
   },
   {
     "id": "klara-and-the-sun",
+    "coverId": 10648686,
     "title": "Klara and the Sun",
     "author": "Kazuo Ishiguro",
     "genre": "Science Fiction",
@@ -625,6 +677,7 @@
   },
   {
     "id": "when-woman-were-dragons",
+    "coverId": 12685140,
     "title": "When Women Were Dragons",
     "author": "Kelly Barnhill",
     "genre": "Fantasy",
@@ -637,6 +690,7 @@
   },
   {
     "id": "the-nightingale",
+    "coverId": 8314147,
     "title": "The Nightingale",
     "author": "Kristin Hannah",
     "genre": "Historical Fiction",
@@ -649,6 +703,7 @@
   },
   {
     "id": "society-of-lies",
+    "coverId": 14821620,
     "title": "Society of Lies",
     "author": "Lauren Ling Brown",
     "genre": "Thriller",
@@ -661,6 +716,7 @@
   },
   {
     "id": "then-she-was-gone",
+    "coverId": 10139078,
     "title": "Then She Was Gone",
     "author": "Lisa Jewell",
     "genre": "Thriller",
@@ -673,6 +729,7 @@
   },
   {
     "id": "the-three-body-problem",
+    "coverId": 9157544,
     "title": "The Three-Body Problem",
     "author": "Liu Cixin",
     "genre": "Science Fiction",
@@ -685,6 +742,7 @@
   },
   {
     "id": "the-guest-list",
+    "coverId": 10096112,
     "title": "The Guest List",
     "author": "Lucy Foley",
     "genre": "Thriller",
@@ -697,6 +755,7 @@
   },
   {
     "id": "the-hunting-party",
+    "coverId": 8797519,
     "title": "The Hunting Party",
     "author": "Lucy Foley",
     "genre": "Thriller",
@@ -709,6 +768,7 @@
   },
   {
     "id": "the-finest-hotel-in-kabul-a-people-s-history-of-afghanistan",
+    "coverId": null,
     "title": "The Finest Hotel in Kabul: A People's History of Afghanistan",
     "author": "Lyse Doucet",
     "genre": "Non-Fiction",
@@ -721,6 +781,7 @@
   },
   {
     "id": "eeny-meeny",
+    "coverId": 15195307,
     "title": "Eeny Meeny",
     "author": "M.J. Arlidge",
     "genre": "Thriller",
@@ -733,6 +794,7 @@
   },
   {
     "id": "circe",
+    "coverId": 8739376,
     "title": "Circe",
     "author": "Madeline Miller",
     "genre": "Fantasy",
@@ -745,6 +807,7 @@
   },
   {
     "id": "hamnet",
+    "coverId": 10306590,
     "title": "Hamnet",
     "author": "Maggie O'Farrell",
     "genre": "Historical Fiction",
@@ -757,6 +820,7 @@
   },
   {
     "id": "finding-my-way",
+    "coverId": null,
     "title": "Finding My Way",
     "author": "Malala Yousafzai",
     "genre": "Non-Fiction",
@@ -769,6 +833,7 @@
   },
   {
     "id": "the-wall",
+    "coverId": 824835,
     "title": "The Wall",
     "author": "Marlen Haushofer",
     "genre": "Science Fiction",
@@ -781,6 +846,7 @@
   },
   {
     "id": "ordinary-story-from-a-pencil-to-a-movement",
+    "coverId": null,
     "title": "An Ordinary Story: From a Pencil to a Movement",
     "author": "Matthew Norton",
     "genre": "Non-Fiction",
@@ -793,6 +859,7 @@
   },
   {
     "id": "the-let-them-theory",
+    "coverId": 15165806,
     "title": "The Let Them Theory",
     "author": "Mel Robbins",
     "genre": "Non-Fiction",
@@ -805,6 +872,7 @@
   },
   {
     "id": "jurassic-park",
+    "coverId": 12882940,
     "title": "Jurassic Park",
     "author": "Michael Crichton",
     "genre": "Science Fiction",
@@ -817,6 +885,7 @@
   },
   {
     "id": "pachinko",
+    "coverId": 8044605,
     "title": "Pachinko",
     "author": "Min Jin Lee",
     "genre": "Historical Fiction",
@@ -829,6 +898,7 @@
   },
   {
     "id": "on-earth-we-re-briefly-gorgeous",
+    "coverId": 10030425,
     "title": "On Earth We're Briefly Gorgeous",
     "author": "Ocean Vuong",
     "genre": "Literary Fiction",
@@ -841,6 +911,7 @@
   },
   {
     "id": "prophet-song",
+    "coverId": 14814200,
     "title": "Prophet Song",
     "author": "Paul Lynch",
     "genre": "Science Fiction",
@@ -853,6 +924,7 @@
   },
   {
     "id": "the-girl-on-the-train",
+    "coverId": 7350360,
     "title": "The Girl on the Train",
     "author": "Paula Hawkins",
     "genre": "Thriller",
@@ -865,6 +937,7 @@
   },
   {
     "id": "there-is-no-antimemetics-division",
+    "coverId": 11457905,
     "title": "There Is No Antimemetics Division",
     "author": "qntm",
     "genre": "Science Fiction",
@@ -877,6 +950,7 @@
   },
   {
     "id": "the-poppy-war",
+    "coverId": 8463552,
     "title": "The Poppy War",
     "author": "R. F. Kuang",
     "genre": "Fantasy",
@@ -889,6 +963,7 @@
   },
   {
     "id": "mrs-caliban",
+    "coverId": 9255879,
     "title": "Mrs Caliban",
     "author": "Rachel Ingalls",
     "genre": "Literary Fiction",
@@ -901,6 +976,7 @@
   },
   {
     "id": "fahrenheit-451",
+    "coverId": 12993656,
     "title": "Fahrenheit 451",
     "author": "Ray Bradbury",
     "genre": "Science Fiction",
@@ -913,6 +989,7 @@
   },
   {
     "id": "fourth-wing",
+    "coverId": 14407898,
     "title": "Fourth Wing",
     "author": "Rebecca Yarros",
     "genre": "Fantasy",
@@ -925,6 +1002,7 @@
   },
   {
     "id": "the-only-one-left",
+    "coverId": 13189306,
     "title": "The Only One Left",
     "author": "Riley Sager",
     "genre": "Thriller",
@@ -937,6 +1015,7 @@
   },
   {
     "id": "the-house-across-the-lake",
+    "coverId": 12802833,
     "title": "The House Across the Lake",
     "author": "Riley Sager",
     "genre": "Thriller",
@@ -949,6 +1028,7 @@
   },
   {
     "id": "home-before-dark",
+    "coverId": 10184769,
     "title": "Home Before Dark",
     "author": "Riley Sager",
     "genre": "Thriller",
@@ -961,6 +1041,7 @@
   },
   {
     "id": "final-girls",
+    "coverId": 8807201,
     "title": "Final Girls",
     "author": "Riley Sager",
     "genre": "Thriller",
@@ -973,6 +1054,7 @@
   },
   {
     "id": "medusa",
+    "coverId": 13235179,
     "title": "Medusa",
     "author": "Rosie Hewlett",
     "genre": "Fantasy",
@@ -985,6 +1067,7 @@
   },
   {
     "id": "medea",
+    "coverId": null,
     "title": "Medea",
     "author": "Rosie Hewlett",
     "genre": "Fantasy",
@@ -997,6 +1080,7 @@
   },
   {
     "id": "i-m-not-as-well-as-i-thought-i-was",
+    "coverId": 14804099,
     "title": "I'm Not as Well as I Thought I Was",
     "author": "Ruby Wax",
     "genre": "Non-Fiction",
@@ -1009,6 +1093,7 @@
   },
   {
     "id": "the-turn-of-the-key",
+    "coverId": 8753735,
     "title": "The Turn of the Key",
     "author": "Ruth Ware",
     "genre": "Thriller",
@@ -1021,6 +1106,7 @@
   },
   {
     "id": "carmilla",
+    "coverId": 973851,
     "title": "Carmilla",
     "author": "Sheridan Le Fanu",
     "genre": "Horror",
@@ -1033,6 +1119,7 @@
   },
   {
     "id": "the-shining",
+    "coverId": 12376585,
     "title": "The Shining",
     "author": "Stephen King",
     "genre": "Horror",
@@ -1045,6 +1132,7 @@
   },
   {
     "id": "grain-of-sand",
+    "coverId": null,
     "title": "Grain of Sand",
     "author": "Steve N Marshall",
     "genre": "Thriller",
@@ -1057,6 +1145,7 @@
   },
   {
     "id": "educated",
+    "coverId": 8314077,
     "title": "Educated",
     "author": "Tara Westover",
     "genre": "Non-Fiction",
@@ -1069,6 +1158,7 @@
   },
   {
     "id": "daisy-jones-and-the-six",
+    "coverId": 8742674,
     "title": "Daisy Jones and The Six",
     "author": "Taylor Jenkins Reid",
     "genre": "Historical Fiction",
@@ -1081,6 +1171,7 @@
   },
   {
     "id": "i-am-pilgrim",
+    "coverId": 9128395,
     "title": "I Am Pilgrim",
     "author": "Terry Hayes",
     "genre": "Thriller",
@@ -1093,6 +1184,7 @@
   },
   {
     "id": "the-making-of-another-major-motion-picture-masterpiece",
+    "coverId": 13190438,
     "title": "The Making of Another Major Motion Picture Masterpiece",
     "author": "Tom Hanks",
     "genre": "Contemporary Fiction",
@@ -1105,6 +1197,7 @@
   },
   {
     "id": "the-murder-game",
+    "coverId": 13533131,
     "title": "The Murder Game",
     "author": "Tom Hindle",
     "genre": "Thriller",
@@ -1117,6 +1210,7 @@
   },
   {
     "id": "beloved",
+    "coverId": 8261367,
     "title": "Beloved",
     "author": "Toni Morrison",
     "genre": "Historical Fiction",
@@ -1129,6 +1223,7 @@
   },
   {
     "id": "before-the-coffee-gets-cold",
+    "coverId": 10138333,
     "title": "Before the Coffee Gets Cold",
     "author": "Toshikazu Kawaguchi",
     "genre": "Contemporary Fiction",
@@ -1141,6 +1236,7 @@
   },
   {
     "id": "the-invisible-life-of-addie-larue",
+    "coverId": 10092261,
     "title": "The Invisible Life of Addie LaRue",
     "author": "V. E. Schwab",
     "genre": "Fantasy",
@@ -1153,6 +1249,7 @@
   },
   {
     "id": "brotherless-night",
+    "coverId": 14824259,
     "title": "Brotherless Night",
     "author": "V.V. Ganeshananthan",
     "genre": "Historical Fiction",
@@ -1165,6 +1262,7 @@
   },
   {
     "id": "homegoing",
+    "coverId": 8081171,
     "title": "Homegoing",
     "author": "Yaa Gyasi",
     "genre": "Historical Fiction",
@@ -1177,6 +1275,7 @@
   },
   {
     "id": "shuggie-bain",
+    "coverId": 9271540,
     "title": "Shuggie Bain",
     "author": "Douglas Stuart",
     "genre": "Literary Fiction",

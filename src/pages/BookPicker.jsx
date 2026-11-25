@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Dice1, Dice5, Dices, RefreshCw } from 'lucide-react'
+import BookCover from '../components/BookCover.jsx'
 import './Cards.css'
 import './BookPicker.css'
 
@@ -8,7 +9,7 @@ function pickOne(books, excluded) {
   return available.length ? available[Math.floor(Math.random() * available.length)] : null
 }
 
-export default function BookPicker({ books }) {
+export default function BookPicker({ books, onCoverResolved }) {
   const suggestions = books.filter((book) => book.status === 'suggested')
   const [picked, setPicked] = useState([null, null, null])
   const [rolls, setRolls] = useState([0, 0, 0])
@@ -83,11 +84,14 @@ export default function BookPicker({ books }) {
                 </div>
               </> : book ? <>
                 <span className="picker__confetti" aria-hidden="true">{Array.from({ length: 10 }, (_, i) => <i key={i} />)}</span>
-                <h2>{book.title}</h2>
-                <p className="card__author">{book.author}</p>
-                <p className="card__genre">{[book.genre, book.secondaryGenre].filter(Boolean).join(' / ')}</p>
-                {book.notes && <p className="card__notes">{book.notes}</p>}
-                {book.contentWarnings && <p className="picker__warnings"><strong>Content warnings:</strong> <span className="preserve-lines">{book.contentWarnings}</span></p>}
+                <BookCover book={book} onCoverResolved={onCoverResolved} />
+                <div className="picker__details" tabIndex={0} role="region" aria-label={`Option ${index + 1} book details`}>
+                  <h2>{book.title}</h2>
+                  <p className="card__author">{book.author}</p>
+                  <p className="card__genre">{[book.genre, book.secondaryGenre].filter(Boolean).join(' / ')}</p>
+                  {book.notes && <p className="card__notes">{book.notes}</p>}
+                  {book.contentWarnings && <p className="picker__warnings"><strong>Content warnings:</strong> <span className="preserve-lines">{book.contentWarnings}</span></p>}
+                </div>
               </> : <><p className="picker__question">?</p><p className="picker__waiting">Waiting for a roll...</p></>}
             </article>
             <button className="bookclub-button bookclub-button--quiet picker__roll" onClick={() => rollOne(index)} disabled={!suggestions.length || rolling.length > 0}><RefreshCw size={17} /> {book ? 'Re-roll' : 'Roll'} option {index + 1}</button>
