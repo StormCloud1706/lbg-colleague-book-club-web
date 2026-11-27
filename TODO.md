@@ -17,7 +17,7 @@ Each feature gets its own branch as we work through it.
 - [ ] Revisit public editing and database access rules before adding admin-only features.
 
 ## Book lifecycle
-- [ ] Remove the Add book button from Past Reads.
+- [x] Remove the Add book button from Past Reads.
 - [ ] When a book is marked read, prompt for the group rating and move it to Past Reads.
 - [ ] Make changing a book to current update the homepage and decide how to handle an existing current read.
 - [ ] Keep manual status changes compatible with the future vote-closing workflow.

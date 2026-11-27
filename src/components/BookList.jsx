@@ -41,7 +41,7 @@ export default function BookList({ library, status }) {
       <header className="list-heading">
         <div><h1 className="bookclub-page__title">{past ? 'Past Reads' : 'Reading List'}</h1>
           <p>{list.length} {past ? 'books read' : 'suggested books'}</p></div>
-        <button className="bookclub-button" onClick={() => setEditing({})}><Plus size={18} /> Add book</button>
+        {!past && <button className="bookclub-button" onClick={() => setEditing({})}><Plus size={18} /> Add book</button>}
       </header>
       <div className="list-filters">
         <label>Search books <span className="search-field"><Search size={18} aria-hidden="true" /><input value={query} onChange={(e) => { setQuery(e.target.value); setPage(1) }} placeholder="Title, author or keyword" /></span></label>
