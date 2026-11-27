@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router'
-import Sidebar from './components/Sidebar.jsx'
+import Header from './components/Header.jsx'
 import BookClubHome from './pages/BookClubHome.jsx'
 import BookPicker from './pages/BookPicker.jsx'
 import PastReads from './pages/PastReads.jsx'
@@ -18,7 +18,7 @@ export default function App() {
 
   return (
     <div className="bookclub-shell">
-      <Sidebar />
+      <Header />
       <main className="bookclub-main">
         <div className="bookclub-page">
           {library.error && <p className="storage-error" role="alert">{library.error}</p>}

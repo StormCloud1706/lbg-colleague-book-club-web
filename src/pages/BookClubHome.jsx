@@ -18,11 +18,11 @@ export default function BookClubHome({ books }) {
     .sort((a, b) => (b.dateRead || '').localeCompare(a.dateRead || ''))[0]
   return (
     <section className="home">
-      <h1 className="bookclub-page__title">Welcome to LBG's Colleague Book Club!</h1>
+      <h1 className="bookclub-page__title">Welcome to Colleague Book Club!</h1>
       <div className="home__intro">
         <p>I have created this space for our book club members to have a one stop shop for tracking and adding to our Reading List, seeing what we're currently reading, and browsing past books along with their average ratings.</p>
         <p>I plan to add functionality for voting on books and leaving reviews in the near future.</p>
-        <p>Click the links in the sidebar to explore!</p>
+        <p>Use the links at the top to explore!</p>
       </div>
       <div className="cards home__cards">
         <article className="card card--cream"><p className="card__label">Currently reading</p><BookInfo book={current} /></article>

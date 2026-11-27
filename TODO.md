@@ -54,7 +54,7 @@ Each feature gets its own branch as we work through it.
 - [ ] Apply simple genre-variety rules when picking vote options, with a fallback if variety isn't possible.
 
 ## Navigation and layout
-- [ ] Replace the sidebar with a responsive top header and centre the page content.
+- [x] Replace the sidebar with a responsive top header and centre the page content.
 
 ## Website feedback
 - [ ] Add a feedback form and choose a safe way to deliver responses by email.

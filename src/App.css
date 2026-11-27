@@ -1,24 +1,14 @@
 .bookclub-main {
-  margin-left: var(--bookclub-sidebar-width);
   padding: 3rem 2rem 4rem;
 }
 
-/* Centre the page in the whole window, as the original did, but never slide under the sidebar. */
 .bookclub-page {
   width: min(var(--bookclub-content-width), 100%);
-  margin-left: max(
-    0px,
-    calc((100vw - var(--bookclub-content-width)) / 2 - var(--bookclub-sidebar-width) - 2rem)
-  );
+  margin: 0 auto;
 }
 
 @media (max-width: 820px) {
   .bookclub-main {
-    margin-left: 0;
     padding: 1.75rem 1rem 3rem;
-  }
-
-  .bookclub-page {
-    margin-left: 0;
   }
 }
