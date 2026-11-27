@@ -50,4 +50,4 @@ Open the local address printed by Vite. The web configuration is included in the
 
 Firebase Hosting is configured in [firebase.json](./firebase.json). Build with the intended Firebase configuration before deploying.
 
-See [TODO.md](./TODO.md) for what's planned next.
+See [TODO.md](./TODO.md) for what's planned next and [BOOK_CLUB_FLOW.md](./BOOK_CLUB_FLOW.md) for the planned review and voting flow.
