@@ -22,13 +22,13 @@ export default function App() {
       <main className="bookclub-main">
         <div className="bookclub-page">
           {library.error && <p className="storage-error" role="alert">{library.error}</p>}
-          <Routes>
+          {library.loading ? <p>Loading the shared book list…</p> : !library.unavailable ? <Routes>
             <Route path="/" element={<BookClubHome books={library.books} />} />
             <Route path="/reading-list" element={<ReadingList library={library} />} />
             <Route path="/past-reads" element={<PastReads library={library} />} />
             <Route path="/book-picker" element={<BookPicker books={library.books} onCoverResolved={library.setBookCover} />} />
             <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
+          </Routes> : null}
         </div>
       </main>
     </div>

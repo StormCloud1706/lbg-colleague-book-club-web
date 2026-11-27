@@ -1,55 +1,70 @@
-import { useCallback, useRef, useState } from 'react'
-import seedBooks from './data/books.json'
-import { loadBooks, saveBooks } from './bookStorage.js'
-import { bookCoverKey, COVER_LOOKUP_VERSION } from './bookCovers.js'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { createSharedBooks } from './firestoreBooks.js'
 
 export function useBooks() {
-  const [initial] = useState(() => {
-    try {
-      return { books: loadBooks(), error: '' }
-    } catch (error) {
-      console.error('Could not load the saved book list:', error)
-      return { books: seedBooks, error: 'Could not load your saved books. The original list is shown; changes are disabled to protect your saved data.' }
-    }
-  })
-  const [books, setBooks] = useState(initial.books)
-  const booksRef = useRef(initial.books)
-  const [error, setError] = useState(initial.error)
+  const [books, setBooks] = useState([])
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
+  const [unavailable, setUnavailable] = useState(false)
+  const store = useRef(null)
 
-  const commit = useCallback((change) => {
-    if (initial.error) return false
+  useEffect(() => {
+    let active = true
+    let unsubscribe
+    Promise.resolve().then(() => {
+      store.current ??= createSharedBooks()
+      return store.current.initialize()
+    }).then(() => {
+      if (!active) return
+      unsubscribe = store.current.subscribe((list) => {
+        if (!active) return
+        setBooks(list)
+        setLoading(false)
+      }, (cause) => {
+        console.error('Could not read the shared book list:', cause)
+        if (active) {
+          setError('Could not load the shared book list. Check your connection and Firebase setup, then refresh.')
+          setUnavailable(true)
+          setLoading(false)
+        }
+      })
+    }).catch((cause) => {
+      console.error('Could not initialize the shared book list:', cause)
+      if (active) {
+        setError(cause instanceof Error && cause.message.startsWith('Firebase web configuration')
+          ? cause.message
+          : 'Could not connect to the shared book list. Check your connection and Firebase setup, then refresh.')
+        setUnavailable(true)
+        setLoading(false)
+      }
+    })
+    return () => {
+      active = false
+      unsubscribe?.()
+    }
+  }, [])
+
+  const write = useCallback(async (action, ...args) => {
     try {
-      const next = change(booksRef.current)
-      saveBooks(next)
-      booksRef.current = next
-      setBooks(next)
-      setError('')
+      if (!store.current) throw new Error('The shared book list is not configured.')
+      await store.current[action](...args)
+      if (action !== 'setBookCover') setError('')
       return true
     } catch (cause) {
-      console.error('Could not save the book list:', cause)
-      setError('Could not save your changes in this browser. Check your browser storage settings and try again.')
+      console.error('Could not update the shared book list:', cause)
+      setError('Could not save your change to the shared book list. Check your connection and try again.')
       return false
     }
-  }, [initial.error])
+  }, [])
 
   const setBookCover = useCallback((book, coverId) => {
-    const current = booksRef.current.find((item) => item.id === book.id)
-    // A lookup can finish after its book has been edited or deleted.
-    if (!current || bookCoverKey(current) !== bookCoverKey(book) || current.coverId === coverId) return
-    commit((list) => list.map((item) => item.id === book.id ? { ...item, coverId, coverLookupVersion: COVER_LOOKUP_VERSION } : item))
-  }, [commit])
+    void write('setBookCover', book, coverId)
+  }, [write])
 
   return {
-    books,
-    error,
-    setBookCover,
-    addBook: (book) => commit((list) => [{ ...book, id: crypto.randomUUID() }, ...list]),
-    updateBook: (book) => commit((list) => list.map((current) => {
-      if (current.id !== book.id) return current
-      const { coverId: _coverId, coverLookupVersion: _version, ...details } = book
-      return bookCoverKey(current) === bookCoverKey(book)
-        ? { ...book, coverId: current.coverId, coverLookupVersion: current.coverLookupVersion } : details
-    })),
-    deleteBook: (id) => commit((list) => list.filter((book) => book.id !== id)),
+    books, loading, error, unavailable, setBookCover,
+    addBook: (book) => write('addBook', book),
+    updateBook: (book) => write('updateBook', book),
+    deleteBook: (id) => write('deleteBook', id),
   }
 }

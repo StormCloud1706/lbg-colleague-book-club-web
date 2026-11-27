@@ -76,7 +76,7 @@ export default function BookList({ library, status }) {
         <span>Page {currentPage} of {totalPages}</span>
         <button className="bookclub-button bookclub-button--quiet" disabled={currentPage === totalPages} onClick={() => setPage(currentPage + 1)}>Next</button>
       </div>}
-      {editing && <BookForm book={editing.id ? editing : null} status={status} onClose={() => setEditing(null)} onSave={editing.id ? updateBook : addBook} />}
+      {editing && <BookForm book={editing.id ? editing : null} status={status} onClose={() => setEditing(null)} onSave={editing.id ? updateBook : addBook} error={library.error} />}
     </section>
   )
 }
