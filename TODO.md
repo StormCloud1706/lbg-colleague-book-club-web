@@ -18,8 +18,9 @@ Each feature gets its own branch as we work through it.
 
 ## Book lifecycle
 - [x] Remove the Add book button from Past Reads.
-- [ ] When a book is marked read, prompt for the group rating and move it to Past Reads.
-- [ ] Make changing a book to current update the homepage and decide how to handle an existing current read.
+- [ ] On confirmed vote handover, move the current book and its reviews to Past Reads and make the winning book current.
+- [ ] Record the finished book's meeting date: the last Thursday of the relevant month.
+- [ ] Make the homepage and current review page reflect the winning book after handover.
 - [ ] Keep manual status changes compatible with the future vote-closing workflow.
 
 ## Picker card layout
@@ -33,19 +34,26 @@ Each feature gets its own branch as we work through it.
 
 ## Reviews
 - [ ] Create a review page for the current book, linked from its homepage tile.
-- [ ] Store reviews against their book so they remain available in Past Reads.
-- [ ] Decide how individual ratings relate to the group rating and whether to show an average.
+- [ ] Let members leave star ratings in half-star increments and an optional written review, with a name or anonymously, without signing in.
+- [ ] Store reviews against their book so they remain available when it moves to Past Reads.
+- [ ] Add View reviews and Add review options for each Past Read, including manual entry of old Microsoft reviews.
+- [ ] Calculate the club rating from the book's reviews and update it when reviews are added, including for Past Reads.
+- [ ] Leave books with no reviews unrated when moving them to Past Reads; replace an existing past-book rating with the review average once a review is added.
+- [ ] Decide the rating scale's minimum and how averages should be rounded for display.
 
 ## Homepage updates
 - [ ] Ensure current and previous read tiles reflect the intended book when statuses change.
-- [ ] Update the club rating when review collection is complete.
+- [ ] Show the review-based club rating for the previous read.
 
 ## Monthly voting
-- [ ] Add a securely authenticated admin role to open and close votes.
+- [ ] Add a securely authenticated admin role so only the admin can open and close votes; members do not need to sign in.
+- [ ] Enforce admin-only actions in the database, not just in the interface.
 - [ ] Replace the picker page with a vote page; pick the choices behind the scenes when a vote opens.
 - [ ] Let members submit their choice and show current results as a bar chart.
-- [ ] Decide voting rules and how to limit duplicate votes; browser-only checks can be bypassed.
-- [ ] On closing a vote, handle ties and prompt for the old current book's group rating before moving it to Past Reads and making the winner current.
+- [ ] Limit members to one vote per browser without sign-in, accepting that clearing browser data or switching browsers can bypass the limit.
+- [ ] Randomly select the winner from tied books.
+- [ ] On closing a vote, ask the admin whether to make the winner current; if declined, do not change the books.
+- [ ] Decide remaining voting rules, including what happens if no votes are cast and whether a member can change their vote.
 - [ ] Decide whether downloadable picker cards are still useful for Teams posts.
 - [ ] If useful, add image downloads for sharing picker results in Teams and check the exported layout.
 
@@ -66,3 +74,5 @@ Each feature gets its own branch as we work through it.
 - [ ] Keep development deployments separate from the live version.
 - [ ] Decide whether development and production need separate Firebase databases.
 - [ ] Reorganize code by feature as the app grows, without a premature wholesale rewrite.
+
+See [BOOK_CLUB_FLOW.md](./BOOK_CLUB_FLOW.md) for the planned review, voting and book handover flow.
